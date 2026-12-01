@@ -208,7 +208,7 @@ DecorationResult decorateSelection(EditorUI* editorUI, StylePreset const& preset
                      motifScale * 1.25f, colorChannel, 1, order++);
     }
 
-    auto created = editor->createObjectsFromString(gd::string(objects), true, true);
+    auto created = editor->createObjectsFromString(std::string(objects), true, true);
     if (!created || created->count() == 0) {
         result.message = "Geometry Dash couldn't create the decoration objects.";
         return result;
