@@ -3,14 +3,14 @@
 ## Stage 1 — Project foundation
 
 - [x] Create the Geode CMake project.
-- [x] Target Geometry Dash 2.2091 with Geode v6.0.0.
+- [x] Target Geometry Dash 2.2091 with Geode 6.0.0.
 - [x] Register the seven requested visual style presets.
-- [ ] Build and verify the mod for Android 64-bit.
+- [x] Compile Android ARM64 and Android ARM32 packages.
 
 ## Stage 2 — Editor integration
 
 - [x] Add an AUTO GPT entry point inside the level editor.
-- [x] Add a style picker for Hell, Nightmare, Unknown, Creepypasta, Mysterious, Void and Society.
+- [x] Add a style picker for all seven requested styles.
 - [x] Remember the last selected style.
 - [ ] Add explicit start/end range selection independent of object selection.
 - [ ] Add density, detail and framing controls.
@@ -18,23 +18,27 @@
 ## Stage 3 — Decoration planner
 
 - [x] Generate a decoration frame from the selected objects' bounds.
-- [x] Use decorative line and geometric accent objects.
-- [x] Apply a dedicated palette colour channel.
-- [x] Keep all generated objects in one undo action.
-- [ ] Build more varied block designs and layered structures for each style.
-- [ ] Add background, foreground and atmospheric detail systems.
-- [ ] Add spacing and overlap checks for irregular or rotated selections.
+- [x] Add layered rails, geometric motifs, corner ornaments and ambient accents.
+- [x] Apply separate primary, detail and highlight palette channels.
+- [x] Add a mobile object-count cap.
+- [x] Keep generated objects in one undo action.
+- [ ] Add varied block-by-block designs that respond to each block's shape.
+- [ ] Add deeper style-specific background and foreground systems.
+- [ ] Add overlap checks for irregular and rotated selections.
 
 ## Stage 4 — Preview and editing safety
 
-- [ ] Show a preview before applying the generated decoration.
-- [ ] Keep generated objects grouped or tagged so they can be selected again.
+- [ ] Show a before/after preview before applying generated decoration.
+- [ ] Keep generated objects grouped or tagged for later editing.
 - [ ] Add an explicit remove-last-generation action.
-- [ ] Test on Android and verify performance on large selections.
+- [x] Keep the generator limited to decorative object IDs.
+- [ ] Test on real devices and verify visual results, channel behavior and undo/redo.
 
-## Stage 5 — Release
+## Stage 5 — Cross-platform release
 
-- [ ] Pass the Android 64-bit build.
-- [ ] Test on Geometry Dash 2.2091 with Geode v6.0.0.
-- [ ] Test a range of level shapes and confirm undo/redo behavior.
-- [ ] Package and publish a verified Android build.
+- [x] Build Android ARM64.
+- [x] Build Android ARM32.
+- [ ] Complete iOS and macOS builds from the latest source revision.
+- [ ] Complete Windows x64 build.
+- [ ] Test on Geometry Dash 2.2091 + Geode 6.0.0 on each supported platform.
+- [ ] Publish a universal, device-tested release.
