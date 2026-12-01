@@ -1,0 +1,11 @@
+{
+  "geode": "v6.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "midibiwogiorguna.auto-gpt",
+  "name": "AUTO GPT",
+  "version": "v0.1.0",
+  "developer": "midibiwogiorguna-wq",
+  "description": "Style-driven decoration assistant for Geometry Dash levels."
+}
