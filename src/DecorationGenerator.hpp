@@ -1,6 +1,7 @@
 #pragma once
 
 #include <Geode/Geode.hpp>
+#include <Geode/binding/EditorUI.hpp>
 #include "StylePresets.hpp"
 
 namespace autogpt {
@@ -12,7 +13,7 @@ struct DecorationResult {
 };
 
 DecorationResult decorateSelection(
-    geode::EditorUI* editorUI,
+    EditorUI* editorUI,
     StylePreset const& preset
 );
 
