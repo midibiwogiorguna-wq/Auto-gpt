@@ -2,8 +2,6 @@
 
 #include "DecorationGenerator.hpp"
 
-#include <array>
-
 using namespace geode::prelude;
 
 AutoGPTStylePopup* AutoGPTStylePopup::create(EditorUI* editorUI) {
@@ -54,13 +52,9 @@ bool AutoGPTStylePopup::init(EditorUI* editorUI) {
     m_swatch->setPosition({108.f, 72.f});
     m_mainLayer->addChild(m_swatch);
 
-    m_description = CCLabelBMFont::create(
-        "Decorates the selected objects with a generated frame and details.",
-        "chatFont.fnt"
-    );
+    m_description = CCLabelBMFont::create("", "chatFont.fnt");
     m_description->setScale(.43f);
     m_description->setPosition({160.f, 54.f});
-    m_description->setWidth(276.f);
     m_description->setOpacity(210);
     m_mainLayer->addChild(m_description);
 
@@ -112,6 +106,7 @@ void AutoGPTStylePopup::refreshStyle() {
             preset.atmosphereStrength * 100.f
         ).c_str()
     );
+    m_description->limitLabelWidth(276.f, .43f, .3f);
 }
 
 void AutoGPTStylePopup::onPrevious(CCObject*) {
