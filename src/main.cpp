@@ -41,16 +41,7 @@ class $modify(AutoGPTEditorUI, EditorUI) {
         this->addChild(menu, 100);
 
         auto winSize = CCDirector::get()->getWinSize();
-        CCPoint position = {95.f, winSize.height / 2.f + 75.f};
-        if (auto playback = this->getChildByID("playback-menu")) {
-            if (auto music = playback->getChildByID("music-playback-button")) {
-                auto world = playback->convertToWorldSpace(music->getPosition());
-                position = {
-                    world.x + music->getScaledContentWidth() / 2.f + 31.f,
-                    world.y
-                };
-            }
-        }
+        CCPoint position{95.f, winSize.height / 2.f + 75.f};
         menu->setPosition(position);
 
         return true;
