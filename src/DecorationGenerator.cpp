@@ -200,15 +200,14 @@ DecorationResult decorateSelection(EditorUI* editorUI, StylePreset const& preset
 
     // Reserve independent channels so the frame, details and highlights can
     // all use the selected preset palette without touching existing channels.
-    const int primaryChannel = editor->getNextColorChannel();
-    const int detailChannel = editor->getNextColorChannel();
-    const int accentChannel = editor->getNextColorChannel();
-    if (primaryChannel <= 0 || primaryChannel > 999 ||
-        detailChannel <= 0 || detailChannel > 999 ||
-        accentChannel <= 0 || accentChannel > 999) {
-        result.message = "AUTO GPT couldn't find three free colour channels in this level.";
+    const int channelStart = editor->getNextColorChannel();
+    if (channelStart <= 0 || channelStart > 997) {
+        result.message = "AUTO GPT couldn't find enough free colour channels in this level.";
         return result;
     }
+    const int primaryChannel = channelStart;
+    const int detailChannel = channelStart + 1;
+    const int accentChannel = channelStart + 2;
 
     std::string objects;
     objects.reserve(64000);
